@@ -37,7 +37,7 @@ rodar() {
 command -v doas >/dev/null || { aviso "doas nao encontrado. Configure o /etc/doas.conf."; exit 1; }
 
 PACOTES="stow dunst rofi i3lock feh scrot copyq xdg-user-dirs git"
-APPS="firefox ranger htop zathura zathura-pdf-mupdf mpv cmus vim--no_x11"
+APPS="firefox ranger htop zathura zathura-pdf-mupdf mpv cmus vim"
 JOGOS="supertux supertuxkart openttd"
 LAZER="cmatrix tty-clock cowsay figlet sl asciiquarium"
 FONTES="noto-nerd-fonts noto-emoji noto-cjk"
