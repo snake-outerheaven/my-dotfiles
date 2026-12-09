@@ -4,4 +4,4 @@ zathura
 zathura-pdf-mupdf
 mpv
 cmus
-vim--no_x11
+vim
