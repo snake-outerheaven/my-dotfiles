@@ -2,6 +2,6 @@
 firefox
 nnn
 cmus
-vim--no_x11
+vim
 htop
 fastfetch
