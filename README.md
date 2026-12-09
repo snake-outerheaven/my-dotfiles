@@ -31,7 +31,7 @@ Grupos extras (todos por padrão; escolha com `GRUPOS`, por exemplo `GRUPOS="app
 
 | Grupo | Pacotes |
 |---|---|
-| `apps` | `nnn zathura zathura-pdf-mupdf mpv cmus vim--no_x11` |
+| `apps` | `nnn zathura zathura-pdf-mupdf mpv cmus vim` |
 | `jogos` | `supertux supertuxkart openttd` |
 | `lazer` | `cmatrix tty-clock cowsay figlet sl asciiquarium` |
 | `fontes` | `noto-cjk` |

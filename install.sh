@@ -44,7 +44,7 @@ ETC=/etc/bsd-i3
 ESSENCIAIS="i3 i3status i3lock stow rofi alacritty"
 # opcionais: falha vira aviso
 OPCIONAIS="dunst libnotify copyq feh scrot xdg-user-dirs dbus cascadia-code noto-emoji firefox"
-G_APPS="nnn zathura zathura-pdf-mupdf mpv cmus vim--no_x11"
+G_APPS="nnn zathura zathura-pdf-mupdf mpv cmus vim"
 G_JOGOS="supertux supertuxkart openttd"
 G_LAZER="cmatrix tty-clock cowsay figlet sl asciiquarium"
 G_FONTES="noto-cjk"
